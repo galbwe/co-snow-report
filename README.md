@@ -1,0 +1,1 @@
+Aggregated snow reports for the Colorado Mountains
